@@ -1,5 +1,6 @@
-# Distribution / packaging
 node_modules
-
-
-config.bat
+dist
+.env
+.env.*
+*.log
+.vite
